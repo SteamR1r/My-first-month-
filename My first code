@@ -1,0 +1,11 @@
+# Author: SteamR1r
+# Date: 2026
+# Purpose: Learning Python conditionals
+```a=int(input("введите сколько лет вы работаете в сфере ИТ"))
+b=int(input("введите уровень знания английского"))
+c=int(input("введите ваш уровень программирования"))
+d=int(input("введите ваш возраст"))
+if a>=2 and (b=="B2" or b=="C1" or b=="C2") and c>=junior and d>=18:
+ print("вы приняты")
+else:
+ print(" вы не подходите")
